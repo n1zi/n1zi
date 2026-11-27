@@ -18,7 +18,7 @@
 </picture>
 
 <a href="https://illest.world"><img src="assets/card-illest.gif" alt="01 ILLEST. Encrypted group chat: servers, calls, bots, a wallet and music. Rust, Tauri 2, React, MLS. Shipped." width="100%"></a>
-<a href="https://github.com/aural1s"><img src="assets/card-auralis.gif" alt="02 Auralis. A music player that moves with the track: your own files, lyrics in time. Electron, JavaScript. In development." width="100%"></a>
+<a href="https://github.com/aural1s"><img src="assets/card-auralis.gif" alt="02 Auralis. A music player that moves with the track: your own files, lyrics in time. Rust, Tauri 2, Svelte 5. In development." width="100%"></a>
 <a href="https://github.com/n1zi/DigiClip"><img src="assets/card-digiclip.gif" alt="03 DigiClip. A long video in, short captioned clips out. Rust, Tauri 2, React 19. Open source." width="100%"></a>
 <a href="https://github.com/n1zi/Pravera"><img src="assets/card-pravera.gif" alt="04 Pravera. Peer-to-peer remote desktop that finds the fastest path between machines. Rust, iced, iroh. Open source." width="100%"></a>
 <a href="https://nissy.veraks.site"><img src="assets/card-vera.gif" alt="05 Vera. A Windows assistant that runs your coding agents, uses the PC and remembers. Rust, Tauri, TypeScript. Pre-release." width="100%"></a>
